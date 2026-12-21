@@ -5,5 +5,5 @@ Jinja2==3.1.6
 MarkupSafe==3.0.3
 packaging==26.3
 pycparser==3.0
-PyYAML==6.0.3
+PyYAML==6.0.4
 resolvelib==1.2.1
